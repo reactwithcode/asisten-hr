@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asisten-hr"
+version = "0.2.0"
+description = "Asisten Kebijakan HR berbasis RAG dan statistik attrition lokal"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "langchain-core", "langchain-text-splitters", "langchain-huggingface",
+  "sentence-transformers", "transformers", "langchain-qdrant", "qdrant-client",
+  "langchain-openai", "pydantic>=2,<3", "gradio==6.5.1", "python-dotenv",
+  "pandas", "matplotlib",
+]
+
+[project.optional-dependencies]
+hr = ["pypdf"]
+docling = ["langchain-docling"]
+hybrid = ["fastembed"]
+evaluation = ["ragas==0.4.1", "openai", "httpx"]
+observability = ["langsmith"]
+dev = ["pytest", "nbformat", "nbclient", "ipykernel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

@@ -1,0 +1,68 @@
+[
+  {
+    "document_id": "BI-QRIS-01",
+    "publisher": "Bank Indonesia",
+    "title": "QRIS",
+    "source_url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/qris/default.aspx",
+    "planned_path": "data/raw/bi/qris.html",
+    "status": "pending_acquisition_review",
+    "publication_date": null,
+    "acquired_on": null,
+    "sha256": null,
+    "download_url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/qris/default.aspx",
+    "language": "id"
+  },
+  {
+    "document_id": "BI-FAST-01",
+    "publisher": "Bank Indonesia",
+    "title": "FAQ BI-FAST",
+    "source_url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/infrastruktur/Documents/FAQ_BI-FAST.pdf",
+    "planned_path": "data/raw/bi/bi-fast.pdf",
+    "status": "pending_acquisition_review",
+    "publication_date": null,
+    "acquired_on": null,
+    "sha256": null,
+    "download_url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/infrastruktur/Documents/FAQ_BI-FAST.pdf",
+    "language": "id"
+  },
+  {
+    "document_id": "OJK-SLIK-01",
+    "publisher": "OJK",
+    "title": "Panduan Singkat Layanan Informasi Debitur (iDeb) SLIK secara Online",
+    "source_url": "https://ojk.go.id/id/berita-dan-kegiatan/publikasi/Pages/Panduan-Singkat-Layanan-Informasi-Debitur-%28iDeb%29-SLIK-secara-Online.aspx",
+    "planned_path": "data/raw/ojk/ideb.pdf",
+    "status": "pending_acquisition_review",
+    "publication_date": null,
+    "acquired_on": null,
+    "sha256": null,
+    "download_url": null,
+    "language": "id",
+    "notes": "Publication landing page identified; download the linked PDF manually and review its date."
+  },
+  {
+    "document_id": "OJK-LPBBTI-01",
+    "publisher": "OJK",
+    "title": "POJK 40 Tahun 2024 LPBBTI",
+    "source_url": "https://ojk.go.id/id/regulasi/Pages/POJK-40-Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi.aspx",
+    "planned_path": "data/raw/ojk/lpbbti.pdf",
+    "status": "pending_acquisition_review",
+    "publication_date": null,
+    "acquired_on": null,
+    "sha256": null,
+    "download_url": "https://www.ojk.go.id/id/regulasi/Documents/Pages/POJK-40-Tahun-2024-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi/POJK%2040%20Tahun%202024%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi.pdf",
+    "language": "id"
+  },
+  {
+    "document_id": "OJK-SLIK-02",
+    "publisher": "OJK",
+    "title": "Sistem Layanan Informasi Keuangan (SLIK)",
+    "source_url": "https://ojk.go.id/id/kanal/perbankan/Pages/Sistem-Layanan-Informasi-Keuangan-SLIK.aspx",
+    "planned_path": "data/raw/ojk/slik.html",
+    "status": "pending_acquisition_review",
+    "publication_date": null,
+    "acquired_on": null,
+    "sha256": null,
+    "download_url": "https://ojk.go.id/id/kanal/perbankan/Pages/Sistem-Layanan-Informasi-Keuangan-SLIK.aspx",
+    "language": "id"
+  }
+]

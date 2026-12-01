@@ -1,0 +1,82 @@
+[
+  {
+    "id": "BI-01",
+    "institution": "BI",
+    "title": "QRIS",
+    "url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/qris/default.aspx",
+    "sections": [
+      {
+        "id": "definition",
+        "text": "Quick Response Code Indonesian Standard (QRIS) adalah standar nasional kode QR untuk pembayaran yang ditetapkan Bank Indonesia. QRIS memungkinkan interoperabilitas antar penyedia jasa pembayaran (PJP)."
+      },
+      {
+        "id": "benefits",
+        "text": "Pedagang cukup memiliki satu QRIS melalui penyedia jasa pembayaran berizin BI untuk menerima pembayaran dari aplikasi PJP yang kompatibel. Konsumen tidak harus memakai aplikasi yang sama dengan pedagang."
+      },
+      {
+        "id": "payment_modes",
+        "text": "QRIS Merchant Presented Mode (MPM) menggunakan kode QR yang ditampilkan pedagang dan dipindai pelanggan. Pada MPM statis pelanggan mengisi nominal; pada MPM dinamis nominal disiapkan pedagang. Pada Customer Presented Mode (CPM), pelanggan menampilkan kode QR dan pedagang memindainya."
+      }
+    ]
+  },
+  {
+    "id": "BI-02",
+    "institution": "BI",
+    "title": "FAQ BI-FAST",
+    "url": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/infrastruktur/Documents/FAQ_BI-FAST.pdf",
+    "sections": [
+      {
+        "id": "faq_1",
+        "text": "BI-FAST adalah infrastruktur sistem pembayaran ritel nasional Bank Indonesia yang mendukung pembayaran dan transfer dana secara real-time, aman dan efisien."
+      },
+      {
+        "id": "faq_14_15",
+        "text": "BI-FAST tersedia 24 jam sehari, tujuh hari seminggu (24/7), termasuk hari Minggu. Dana diterima secara real-time."
+      },
+      {
+        "id": "faq_16_18_19",
+        "text": "Transfer BI-FAST dapat menggunakan proxy address sebagai alternatif nomor rekening penerima, misalnya nomor ponsel atau alamat email. Penerima harus mendaftarkan proxy address melalui penyedia layanan yang berpartisipasi."
+      },
+      {
+        "id": "faq_24",
+        "text": "Penggunaan proxy address bersifat opsional. Pengguna tetap dapat melakukan transfer BI-FAST menggunakan nomor rekening."
+      }
+    ]
+  },
+  {
+    "id": "OJK-01",
+    "institution": "OJK",
+    "title": "Sistem Layanan Informasi Keuangan (SLIK)",
+    "url": "https://ojk.go.id/id/kanal/perbankan/Pages/Sistem-Layanan-Informasi-Keuangan-SLIK.aspx",
+    "sections": [
+      {
+        "id": "function",
+        "text": "Sistem Layanan Informasi Keuangan (SLIK) dikelola OJK untuk mendukung pengawasan dan layanan informasi keuangan. Kegunaannya mencakup analisis penyediaan dana, manajemen risiko kredit atau pembiayaan, dan penilaian kualitas debitur."
+      },
+      {
+        "id": "online",
+        "text": "Debitur dapat mengajukan permohonan informasi debitur atas namanya sendiri secara daring menggunakan aplikasi iDebKu OJK melalui https://idebku.ojk.go.id. Panduan permohonan tersedia pada laman SLIK OJK."
+      },
+      {
+        "id": "offline",
+        "text": "Permohonan informasi debitur juga tersedia secara luring di kantor OJK dengan membawa dokumen persyaratan sesuai panduan resmi."
+      }
+    ]
+  },
+  {
+    "id": "OJK-02",
+    "institution": "OJK",
+    "title": "LPBBTI",
+    "url": "https://ojk.go.id/id/kanal/iknb/financial-technology/Default.aspx",
+    "sections": [
+      {
+        "id": "definition",
+        "text": "Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI), dikenal sebagai fintech peer-to-peer lending atau pinjaman online, mempertemukan pemberi dana dan penerima dana melalui sistem elektronik untuk perjanjian pinjam-meminjam dalam rupiah."
+      },
+      {
+        "id": "licensing",
+        "text": "OJK mengimbau masyarakat menggunakan penyelenggara LPBBTI yang memiliki izin dari OJK."
+      }
+    ]
+  }
+]

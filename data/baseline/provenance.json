@@ -1,0 +1,11 @@
+{
+  "edition": "Foundational RAG v0.5.3",
+  "kind": "curated paraphrased teaching corpus; not full documents",
+  "documents_source": "FinGuide_AI_Beginner_v0.5.3(1).ipynb",
+  "documents_source_sha256": "93c42ba5a5a328a8a2b0d88399ac08fe288a83003f70017dacece23c1572247d",
+  "questions_source": "FinGuide_AI_v0.5.3.zip / FinGuide_AI_Instructor_v0.5.3.ipynb",
+  "questions_source_sha256": "56a8c8442292a0669ed2a50bb79c4458051400de38bbc67e37cdb2d6c01b006c",
+  "documents": 4,
+  "sections": 12,
+  "questions": 10
+}
