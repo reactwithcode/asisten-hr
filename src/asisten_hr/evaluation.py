@@ -5,6 +5,8 @@ from time import perf_counter
 from .retrieval import retrieve
 
 
+# 16. Menilai hasil kerja RAG kita
+
 def evidence_metrics(retrieved_ids, expected_ids):
     """Small application checks, not a replacement for Ragas semantic metrics."""
     if len(retrieved_ids) != len(set(retrieved_ids)):

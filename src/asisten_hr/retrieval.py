@@ -5,7 +5,8 @@ from .embeddings import check_tokens
 class QuestionInputError(ValueError):
     """The question is missing or exceeds the retrieval input budget."""
 
-
+# 11. Retrieval untuk melakukan pencarian similiary dari vector store. Hasil Retrieved text chunck 1,2,3
+# k=3 ambil 3 kutipan terdekat/teratas. Top-k retrieval: ambil k kutipan teratas yang paling relevan dengan pertanyaan. Misal k=3, maka akan diambil 3 kutipan teratas yang paling relevan dengan pertanyaan.
 def retrieve_with_scores(question, store, tokenizer, k=3):
     """Ambil hingga k kutipan terdekat untuk pertanyaan yang lolos batas masukan."""
     question = question.strip()
