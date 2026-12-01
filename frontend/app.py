@@ -6,6 +6,7 @@ from functools import partial
 from pathlib import Path
 from urllib.parse import urlsplit
 
+# Gradio is a framework for building web-based user interfaces for machine learning models and data science workflows. It allows users to create interactive demos and applications with minimal code, making it easy to showcase and test models in a user-friendly way.
 
 def safe_text(text):
     """Display untrusted generated text as literal text, not links or markup."""
