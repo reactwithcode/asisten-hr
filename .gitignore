@@ -8,3 +8,4 @@ __pycache__/
 .gradio/
 reports/evaluation/*
 !reports/evaluation/README.md
+.DS_Store

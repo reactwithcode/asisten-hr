@@ -172,7 +172,7 @@ def main():
         print(f"Qdrant Cloud siap dengan {indexed} kutipan dari {len(handbooks)} PDF.")
         # Siapkan indeks dan model sekali. Gradio kemudian hanya memberikan pertanyaan ke callback.
         rag = partial(ask, store=store, tokenizer=tokenizer, generate=generate, k=8)
-        attrition_csv = root.parent / "WA_Fn-UseC_-HR-Employee-Attrition.csv"
+        attrition_csv = root.parent / "data" / "raw" / "WA_Fn-UseC_-HR-Employee-Attrition.csv"
         chat = partial(answer_policy, policy_rag=rag, attrition_csv=attrition_csv)
         app = build_app(chat, None, live=True, title="Asisten Kebijakan HR",
                         description="Tanyakan isi dokumen HR atau pola attrition menurut usia dan pendapatan. "
