@@ -1,7 +1,6 @@
 # Asisten Kebijakan HR
 
-Proyek ide nomor 6 dari AI Engineer Batch 1. Aplikasi menjawab pertanyaan
-regulasi ketenagakerjaan Indonesia berdasarkan kutipan PDF dan menghitung
+Aplikasi menjawab pertanyaan regulasi ketenagakerjaan Indonesia berdasarkan kutipan PDF dan menghitung
 statistik attrition dari CSV lokal.
 
 ## Menjalankan Asisten Kebijakan HR
